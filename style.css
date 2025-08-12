@@ -1,0 +1,73 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff6ee;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.header {
+    background-color: #900909;
+    text-align: center;
+    padding: 20px;
+    color:#ffffff;
+}
+
+.header h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.header p {
+    font-size: 1.2rem;
+    margin: 5px 0 0;
+}
+
+/* Menu Layout */
+.menu {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #900909;
+    margin: 15px 0 5px;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #444;
+    padding: 0 10px;
+}
+
+.price {
+    display: block;
+    margin-top: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Responsive for larger screens */
+@media (min-width: 768px) {
+    .menu {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
